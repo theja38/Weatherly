@@ -49,21 +49,6 @@ Icons	OpenWeatherMap Icons / Custom SVGs
 Deployment	GitHub Pages (optional)
 Tools	VS Code, Git, Browser DevTools
 
-🧩 Recommended VS Code Extensions
-
-If you’re using Visual Studio Code, these extensions will make development and debugging smoother:
-
-Extension	Purpose
-Live Server (by Ritwick Dey)	Instantly launches a local development server and auto-reloads the browser when you save files.
-Prettier – Code Formatter	Keeps your HTML, CSS, and JS code neat and consistent.
-ESLint	Identifies and fixes JavaScript syntax and logic issues in real time.
-HTML CSS Support	Provides intelligent CSS class and ID suggestions while editing HTML.
-Auto Rename Tag	Automatically renames paired HTML tags when one is edited.
-IntelliSense for CSS Class Names in HTML	Autocompletes class names defined in your CSS files.
-Path Intellisense	Autocompletes filenames and paths as you type.
-Color Highlight	Highlights color codes (hex, rgb, hsl) directly in your CSS and JS.
-GitLens	Adds powerful Git insights and inline blame annotations.
-Thunder Client (optional)	Lightweight REST client for testing API calls directly inside VS Code.
 
 ⚙️ Installation & Setup
 
