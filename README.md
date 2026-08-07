@@ -55,7 +55,7 @@ Tools	VS Code, Git, Browser DevTools
 Follow these simple steps to run Weatherly on your local machine:
 
 1. Clone the Repository
-git clone https://github.com/theja38/Weatherly.git
+git clone https://github.com/rayapatiravitheja/Weatherly.git
 
 2. Navigate to the Project Directory
    
